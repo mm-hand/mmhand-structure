@@ -1,162 +1,49 @@
-# 机械设计仓库使用规范 | Mechanical Design Repo Guide
+# MM-Hand Mechanical Design
 
-本指南适用于使用 Fusion 360 进行设计，且仓库主要托管 “f3d 工程文件” 和 “STL 打印文件” 的团队。
-This guide is for teams using Fusion 360, with repositories containing F3D and STL files.
+This repository contains the mechanical files for the MM-Hand dexterous hand, its modular motor hub, and the teleoperation mounting brackets. It includes printable parts, editable Autodesk Fusion assemblies, and separate robot descriptions for the left and right hands. For step-by-step assembly instructions, see the [MM-Hand Assembly Guide](https://github.com/mm-hand/docs/wiki/Assembly-Guide).
 
----
+To download the models and their mesh files, install [Git LFS](https://git-lfs.com/) and run:
 
-## 1. 准备工作 / Prerequisites
-
-1. **GitHub 账号** / A GitHub account.
-2. **Git LFS (必须 / Mandatory)**: 
-   - CAD文件是二进制文件，必须启用 LFS 否则会导致仓库过大无法推送。
-   - CAD files are binary; LFS is required to prevent repository bloat.
-   - 安装命令 / Install: `git lfs install`
-
----
-
-## 2. 文件管理规则 / File Management Rules
-
-### 🚫 禁止在文件名中加版本号 / No Version Numbers in Filenames
-- **错误 / Wrong:** `bracket_v1.f3d`, `bracket_final_v2.f3d`
-- **正确 / Right:** `mmhand.f3d`
-- **原因:** Git 会自动记录历史。保持文件名不变可以避免装配体链接失效，并方便追踪零件演进。
-- **Reason:** Git tracks history automatically. Constant naming prevents broken assembly links and enables clear version tracking.
-
-### ⚠️ 二进制冲突预防 / Avoiding Binary Conflicts
-- **原则:** 不要多人同时修改同一个文件。
-- **操作:** 修改前在群组或 Issue 中声明：“正在修改 [零件名]”。
-- **Principle:** No concurrent edits on the same file.
-- **Action:** Declare "Editing [Part Name]" in the group or Issue before starting.
-
----
-
-## 3. 完整工作流 / Complete Workflow
-
-### 🔄 每次开始工作前 - 拉取最新版本 / Before Work - Pull Latest
-
-**方法一：GitHub Desktop**
-1. 打开 GitHub Desktop
-2. 确保左上角显示正确的仓库
-3. 点击 **Fetch origin**（如果有更新，按钮会变成 **Pull origin**）
-4. 再次点击 **Pull origin** 拉取最新文件
-
-**方法二：命令行 (PowerShell / Terminal)**
 ```bash
-git pull
+git lfs install
+git clone https://github.com/mm-hand/mmhand-structure.git
+cd mmhand-structure
 ```
 
----
+## Print a part
 
-### 📝 修改设计文件 / Modify Design Files
+Choose a component below. Use **3MF** to inspect the supplied print job in Bambu Studio, **STEP** to work with solid geometry, or **STL** to slice a part using your own printer profile. The finger and palm folders each contain separate left- and right-hand print jobs.
 
-1. 在 Fusion 360 中打开仓库文件夹内的 f3d 文件
-2. 完成修改后 **保存 (Ctrl+S)**
-3. 如需 3D 打印，导出 STL 并覆盖仓库内的旧 STL 文件
+| Component | Files | Supplied print profile | Layer height |
+| --- | --- | --- | --- |
+| Fingers and thumb | [3MF](3d-printing/finger/3MF/) · [STEP](3d-printing/finger/STEP/) · [STL](3d-printing/finger/STL/) | Bambu Lab X2D | 0.08 mm |
+| Palm | [3MF](3d-printing/palm/3MF/) · [STEP](3d-printing/palm/STEP/) · [STL](3d-printing/palm/STL/) | Bambu Lab X2D | 0.16 mm |
+| Modular motor hub | [3MF](3d-printing/motorhub/3MF/) · [STEP](3d-printing/motorhub/STEP/) · [STL](3d-printing/motorhub/STL/) | Bambu Lab X2D | 0.20 mm |
+| Teleoperation brackets | [3MF](3d-printing/teleoperation/3MF/) · [STEP](3d-printing/teleoperation/STEP/) · [STL](3d-printing/teleoperation/STL/) | Bambu Lab H2C | 0.20 mm |
 
----
+Each `.gcode.3mf` file contains sliced G-code. All nine jobs specify PLA and a 0.4 mm nozzle. If your printer, nozzle, or material differs, slice the relevant STEP or STL with settings for your machine.
 
-### 📤 提交更改 / Commit Changes
+## Edit an assembly in Autodesk Fusion
 
-**方法一：GitHub Desktop**
-1. 打开 GitHub Desktop
-2. 左侧会显示所有更改的文件
-3. 在左下角 **Summary** 输入修改说明（例如: `Update: Adjust motor mounting hole diameter`）
-4. 可选：在 **Description** 输入详细说明
-5. 点击 **Commit to main**
-6. 点击 **Push origin** 上传到远程仓库
+| Assembly | Native file |
+| --- | --- |
+| MM-Hand | [Hand assembly (.f3z)](hand/mmhand_assembly.f3z) |
+| Modular motor hub with metal winch | [Motor hub (.f3d)](motorhub/MotorHub%20Modular_Metal%20Winch.f3d) |
+| Teleoperation mount | [Teleoperation assembly (.f3d)](teleoperation/Teleoperation%20Assembly.f3d) |
 
-**方法二：命令行 (PowerShell / Terminal)**
-```bash
-# 查看更改了哪些文件
-git status
+Upload the hand assembly to your Fusion project as a single `.f3z` archive to keep its linked components together. A separate [Fusion archive](mmhand_description/mmhand_assembly.f3z) is included alongside the robot descriptions. Use the December 2 assembly in `hand/` for mechanical design changes. The October 1 archive in `mmhand_description/` is retained as a reference.
 
-# 添加所有更改的文件
-git add .
+## View the left or right hand model
 
-# 或者只添加特定文件
-git add 文件夹/文件名.f3d
+After cloning the repository, choose the model folder for the hand you need. In a URDF viewer, open the `.urdf` file inside its `urdf/` directory. Keep the sibling `meshes/` directory in place so the viewer can resolve the relative STL paths.
 
-# 提交并填写修改说明
-git commit -m "Update: Adjust motor mounting hole diameter"
+| Hand | Model folder | URDF entry point |
+| --- | --- | --- |
+| Left | [Left-hand description](mmhand_description/left/mmhand_left_hand_assembly_description/) | [mmhand_left_hand_assembly.urdf](mmhand_description/left/mmhand_left_hand_assembly_description/urdf/mmhand_left_hand_assembly.urdf) |
+| Right | [Right-hand description](mmhand_description/right/mmhand_right_hand_assembly_description/) | [mmhand_right_hand_assembly.urdf](mmhand_description/right/mmhand_right_hand_assembly_description/urdf/mmhand_right_hand_assembly.urdf) |
 
-# 推送到远程仓库
-git push origin
-```
+Each model folder also includes the skeleton origins and export diagnostics. The [Skeleton URDF Exporter](mmhand_description/Skeleton_URDF_Exporter.zip) is provided for working with the Fusion export workflow.
 
----
+## License
 
-### ⚠️ 如果推送被拒绝（远程有新版本）/ If Push Rejected
-
-**方法一：GitHub Desktop**
-1. 点击 **Pull origin** 拉取远程更新
-2. 如果有冲突，GitHub Desktop 会提示
-3. 解决冲突后再次 Commit 和 Push
-
-**方法二：命令行**
-```bash
-# 拉取远程更新并合并
-git pull
-
-# 如果有冲突，解决后执行
-git add .
-git commit -m "Resolve merge conflict"
-git push
-```
-
----
-
-## 4. 常见问题 / Common Issues
-
-### ❌ 问：推送到一半失败了 / Push fails halfway
-**答：** 通常是文件太大。确保已经运行过 `git lfs install`，并且仓库根目录有正确的 `.gitattributes` 文件。
-
-### ❌ 问：GitHub Desktop 提示 "Large file detected"
-**答：** 说明 LFS 没有正确配置。联系仓库管理员检查 `.gitattributes` 文件。
-
-### ❌ 问：我不知道其他人改了什么
-**答：** 运行 `git log`（命令行）或在 GitHub Desktop 中点击 **History** 查看所有提交记录。
-
-### ❌ 问：不小心改了别人的文件怎么办
-**答：** 
-```bash
-# 丢弃某个文件的所有本地修改
-git checkout -- 文件路径/文件名.f3d
-```
-
----
-
-## 5. 配置信息 (仅限仓库管理员) / Configuration (Repo Admin Only)
-
-仓库根目录必须包含以下 `.gitattributes` 文件：
-
-```text
-*.f3d filter=lfs diff=lfs merge=lfs -text
-*.f3z filter=lfs diff=lfs merge=lfs -text
-*.stl filter=lfs diff=lfs merge=lfs -text
-```
-
-新人无需手动配置，克隆仓库时会自动应用这些规则。
-
----
-
-## 6. 关于 f3d 文件 / About f3d Files
-
-- f3d 是 Fusion 360 的原生格式，**在线版本不上传设计历史**（草图、特征、装配关系等）
-- 团队统一使用 f3d 作为唯一的工程存档格式
-- f3d 是二进制文件，必须通过 Git LFS 管理
-- f3d is Fusion 360's native format, **containing full design history**
-- The team uses f3d as the **only** engineering archive format
-- f3d files are binary and must be managed via Git LFS
-
----
-
-## 7. 快速参考卡片 / Quick Reference
-
-| 操作 | GitHub Desktop | 命令行 |
-|------|----------------|--------|
-| 拉取最新 | Fetch origin → Pull origin | `git pull` |
-| 查看更改 | 左侧 Changes 面板 | `git status` |
-| 提交 | Summary → Commit | `git add .` → `git commit -m "说明"` |
-| 上传 | Push origin | `git push` |
-| 查看历史 | History 标签页 | `git log` |
+See the [MM-Hand licensing guide](LICENSING.md) for terms covering the mechanical design files, documentation, and software.
