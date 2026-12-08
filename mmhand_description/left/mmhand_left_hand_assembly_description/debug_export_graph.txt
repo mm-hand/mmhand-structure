@@ -1,0 +1,547 @@
+Skeleton URDF export debug graph
+Units: Fusion transforms are centimeters; URDF origins are meters.
+Zero pose: the assembly pose at export time (joints were NOT zeroed).
+
+warnings:
+- Link "link_left_palm_1" has no explicit joint; exported as fixed to base_link.
+
+links:
+- link: base_link
+  fullPathName: (root component)
+  component.name: mmhand_left_hand_assembly
+  parent occurrence: None
+  world transform cm: [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0] (source: assembly_origin)
+  body count: 0
+  mass: None
+  mesh: frame-only link (no solid bodies, no STL)
+
+- link: link_left_palm_1
+  fullPathName: link_left_palm:1
+  component.name: link_left_palm
+  parent occurrence: None
+  world transform cm: [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0] (source: assembly_origin)
+  body count: 30
+  mass: 0.7476905355157889
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_left_palm_1.stl)
+
+- link: link_left_thumb_base_1
+  fullPathName: link_left_thumb_base:1
+  component.name: link_left_thumb_base
+  parent occurrence: None
+  world transform cm: [1.387778780781446e-16, 0.9999999999999996, 5.551115123125783e-17, -4.1177, -1.3877787807814457e-15, -2.969846590872294e-15, -0.9999999999999974, -2.5543000000000005, -0.9999999999999956, -3.830269434956791e-15, -5.5511151231257815e-17, 4.6908, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [1.387778780781446e-16, 0.9999999999999996, 5.551115123125783e-17, -4.1177, -1.3877787807814457e-15, -2.969846590872294e-15, -0.9999999999999974, -2.5543000000000005, -0.9999999999999956, -3.830269434956791e-15, -5.5511151231257815e-17, 4.6908, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 4
+  mass: 0.018541015884709706
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_left_thumb_base_1.stl)
+
+- link: link_aa_without_fin_1
+  fullPathName: link_aa_without_fin:1
+  component.name: link_aa_without_fin
+  parent occurrence: None
+  world transform cm: [1.4571677198205185e-16, -8.905626236455079e-12, -0.9999999999999916, -4.117699999999096, 0.9304175679835006, 0.36650122672051844, -3.2556937355128197e-12, -8.6825928798938, 0.3665012267205204, -0.9304175679835113, 8.29228076471899e-12, 4.0368576139052665, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [1.4571677198205185e-16, -8.905626236455079e-12, -0.9999999999999916, -4.117700000000001, 0.9304175679835006, 0.36650122672051844, -3.2556937355128197e-12, -7.4613999999999905, 0.3665012267205204, -0.9304175679835113, 8.29228076471899e-12, 4.408700000000004, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 3
+  mass: 0.003430476453691988
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_aa_without_fin_1.stl)
+
+- link: link_aa_without_fin_2
+  fullPathName: link_aa_without_fin:2
+  component.name: link_aa_without_fin
+  parent occurrence: None
+  world transform cm: [-0.17364817766692933, -5.689893001203927e-16, 0.9848077530122112, 3.5024673060811664, -4.163336342344337e-17, 1.0, 3.885780586188048e-16, -4.4258999999999995, -0.9848077530122115, 2.7755575615628914e-17, -0.17364817766692944, 9.321067865708027, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [-0.17364817766692933, -5.689893001203927e-16, 0.9848077530122112, 3.281499999999999, -4.163336342344337e-17, 1.0, 3.885780586188048e-16, -4.324299999999999, -0.9848077530122115, 2.7755575615628914e-17, -0.17364817766692944, 8.067899999999987, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 3
+  mass: 0.003430476453691988
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_aa_without_fin_2.stl)
+
+- link: link_aa_with_fin_1
+  fullPathName: link_aa_with_fin:1
+  component.name: link_aa_with_fin
+  parent occurrence: None
+  world transform cm: [0.0, 3.4159948346711977e-17, 0.9999999999999987, -4.0323, 1.084245769122865e-17, 1.0, -3.415994834671196e-17, -4.4259, -0.9999999999999987, 1.0842457691228615e-17, 4.176362787657777e-51, 10.678499999999998, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [0.0, 3.4159948346711977e-17, 0.9999999999999987, -4.0323, 1.084245769122865e-17, 1.0, -3.415994834671196e-17, -4.3243, -0.9999999999999987, 1.0842457691228615e-17, 4.176362787657777e-51, 9.405999999999999, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 3
+  mass: 0.0038069183751201882
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_aa_with_fin_1.stl)
+
+- link: link_aa_with_fin_2
+  fullPathName: link_aa_with_fin:2
+  component.name: link_aa_with_fin
+  parent occurrence: None
+  world transform cm: [1.1102230246251578e-16, 3.43898488696777e-17, 0.9999999999999978, -1.6023, -5.5035262594648406e-17, 1.0, -3.438984886967761e-17, -4.4259, -0.9999999999999978, -5.5035262594648517e-17, 1.1102230246251578e-16, 10.678499999999998, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [1.1102230246251578e-16, 3.43898488696777e-17, 0.9999999999999978, -1.6022999999999998, -5.5035262594648406e-17, 1.0, -3.438984886967761e-17, -4.3243, -0.9999999999999978, -5.5035262594648517e-17, 1.1102230246251578e-16, 9.406, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 3
+  mass: 0.0038069183751201882
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_aa_with_fin_2.stl)
+
+- link: link_aa_with_fin_3
+  fullPathName: link_aa_with_fin:3
+  component.name: link_aa_with_fin
+  parent occurrence: None
+  world transform cm: [1.6653345369377363e-16, 6.33693178037961e-17, 0.9999999999999973, 0.7677000000000032, -6.119503887030777e-17, 1.0, -6.336931780379591e-17, -4.4259, -0.9999999999999973, -6.119503887030793e-17, 1.6653345369377363e-16, 10.678499999999994, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [1.6653345369377363e-16, 6.33693178037961e-17, 0.9999999999999973, 0.7677000000000034, -6.119503887030777e-17, 1.0, -6.336931780379591e-17, -4.3243, -0.9999999999999973, -6.119503887030793e-17, 1.6653345369377363e-16, 9.405999999999997, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 3
+  mass: 0.0038069183751201882
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_aa_with_fin_3.stl)
+
+- link: link_proximal_phalanx_1
+  fullPathName: link_proximal_phalanx:1
+  component.name: link_proximal_phalanx
+  parent occurrence: None
+  world transform cm: [-0.999999999999997, -1.039446303937964e-14, 8.90718054868958e-12, -4.117699999995833, -3.255781732202311e-12, -0.9304175679835067, -0.366501226720524, -10.13238783003537, 8.292301109624012e-12, -0.3665012267205227, 0.9304175679835232, 3.8611820534422887, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [-0.999999999999997, -1.039446303937964e-14, 8.90718054868958e-12, -4.1177, -3.255781732202311e-12, -0.9304175679835067, -0.366501226720524, -8.645356355258993, 8.292301109624012e-12, -0.3665012267205227, 0.9304175679835232, 3.9423271889981395, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 8
+  mass: 0.014033916892387779
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_proximal_phalanx_1.stl)
+
+- link: link_proximal_phalanx_2
+  fullPathName: link_proximal_phalanx:2
+  component.name: link_proximal_phalanx
+  parent occurrence: None
+  world transform cm: [1.0000000000000002, -1.6653345369377348e-16, -3.415994834671209e-17, -4.032300000000004, -3.4159948346712014e-17, -1.2702858817525672e-16, -0.9999999999999982, -4.793799999999999, 5.551115123125783e-17, 0.9999999999999989, -1.2702858817525677e-16, 12.0918, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [1.0000000000000002, -1.6653345369377348e-16, -3.415994834671209e-17, -4.032300000000004, -3.4159948346712014e-17, -1.2702858817525672e-16, -0.9999999999999982, -4.3243, 5.551115123125783e-17, 0.9999999999999989, -1.2702858817525677e-16, 10.678500000000001, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 8
+  mass: 0.014033916892387779
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_proximal_phalanx_2.stl)
+
+- link: link_proximal_phalanx_3
+  fullPathName: link_proximal_phalanx:3
+  component.name: link_proximal_phalanx
+  parent occurrence: None
+  world transform cm: [0.9999999999999998, 1.1102230246251564e-16, -3.4389848869677526e-17, -1.6022999999999974, -3.438984886967768e-17, -6.115086788937973e-17, -0.9999999999999993, -4.793800000000002, 1.553531576230512e-33, 0.9999999999999993, -6.115086788937976e-17, 12.0918, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [0.9999999999999998, 1.1102230246251564e-16, -3.4389848869677526e-17, -1.6022999999999976, -3.438984886967768e-17, -6.115086788937973e-17, -0.9999999999999993, -4.324300000000002, 1.553531576230512e-33, 0.9999999999999993, -6.115086788937976e-17, 10.6785, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 8
+  mass: 0.014033916892387779
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_proximal_phalanx_3.stl)
+
+- link: link_proximal_phalanx_4
+  fullPathName: link_proximal_phalanx:4
+  component.name: link_proximal_phalanx
+  parent occurrence: None
+  world transform cm: [1.0000000000000002, -1.1102230246251568e-16, -2.1735954380352733e-17, 0.7677000000000014, -6.336931780379612e-17, -5.4991091613720414e-17, -0.9999999999999997, -4.7938, 1.1102230246251568e-16, 1.0000000000000002, 5.603121084879522e-17, 12.091799999999997, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [1.0000000000000002, -1.1102230246251568e-16, -2.1735954380352733e-17, 0.7677000000000016, -6.336931780379612e-17, -5.4991091613720414e-17, -0.9999999999999997, -4.3243, 1.1102230246251568e-16, 1.0000000000000002, 5.603121084879522e-17, 10.678499999999998, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 8
+  mass: 0.014033916892387779
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_proximal_phalanx_4.stl)
+
+- link: link_proximal_phalanx_5
+  fullPathName: link_proximal_phalanx:5
+  component.name: link_proximal_phalanx
+  parent occurrence: None
+  world transform cm: [0.9848077530122112, 0.17364817766692942, 3.382710778154774e-16, 3.747884275577838, 3.8857805861873527e-16, -1.0755285551056203e-16, -1.0, -4.793799999999999, -0.17364817766692942, 0.9848077530122065, -1.3808398868775384e-15, 10.71289666304018, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [0.9848077530122112, 0.17364817766692942, 3.382710778154774e-16, 3.5024673060811664, 3.8857805861873527e-16, -1.0755285551056203e-16, -1.0, -4.324299999999999, -0.17364817766692942, 0.9848077530122065, -1.3808398868775384e-15, 9.321067865708029, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 8
+  mass: 0.014033916892387779
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_proximal_phalanx_5.stl)
+
+- link: link_distal_phalanx_1
+  fullPathName: link_distal_phalanx:1
+  component.name: link_distal_phalanx
+  parent occurrence: None
+  world transform cm: [-0.9999999999999982, -1.496025534605813e-14, 8.911427151758647e-12, -4.117699999996254, -3.2558870761265627e-12, -0.9304175679835143, -0.36650122672052166, -13.03799284026392, 8.292293698953422e-12, -0.3665012267205255, 0.930417567983527, 2.669988079089369, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [-0.9999999999999982, -1.496025534605813e-14, 8.911427151758647e-12, -4.117699999999988, -3.2558870761265627e-12, -0.9304175679835143, -0.36650122672052166, -12.288558431409179, 8.292293698953422e-12, -0.3665012267205255, 0.930417567983527, 2.5136804438806255, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 6
+  mass: 0.012418112790475753
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_distal_phalanx_1.stl)
+
+- link: link_distal_phalanx_2
+  fullPathName: link_distal_phalanx:2
+  component.name: link_distal_phalanx
+  parent occurrence: None
+  world transform cm: [0.9999999999999996, -1.3877787807814457e-16, -3.4159948346712094e-17, -4.032300000000004, -3.415994834671198e-17, -1.2702858817525658e-16, -0.9999999999999978, -4.750399999999998, 3.0814879110195774e-32, 0.9999999999999978, -1.2702858817525648e-16, 15.231799999999994, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [0.9999999999999996, -1.3877787807814457e-16, -3.4159948346712094e-17, -4.032300000000004, -3.415994834671198e-17, -1.2702858817525658e-16, -0.9999999999999978, -4.330299999999999, 3.0814879110195774e-32, 0.9999999999999978, -1.2702858817525648e-16, 14.591799999999996, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 6
+  mass: 0.012418112790475753
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_distal_phalanx_2.stl)
+
+- link: link_distal_phalanx_3
+  fullPathName: link_distal_phalanx:3
+  component.name: link_distal_phalanx
+  parent occurrence: None
+  world transform cm: [0.9999999999999998, 1.1102230246251565e-16, -3.43898488696775e-17, -1.6022999999999963, -3.4389848869677686e-17, -6.115086788937968e-17, -0.9999999999999984, -4.7504, -5.551115123125793e-17, 0.9999999999999982, -6.115086788937967e-17, 15.231799999999993, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [0.9999999999999998, 1.1102230246251565e-16, -3.43898488696775e-17, -1.6022999999999963, -3.4389848869677686e-17, -6.115086788937968e-17, -0.9999999999999984, -4.3303, -5.551115123125793e-17, 0.9999999999999982, -6.115086788937967e-17, 14.591799999999994, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 6
+  mass: 0.012418112790475753
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_distal_phalanx_3.stl)
+
+- link: link_distal_phalanx_4
+  fullPathName: link_distal_phalanx:4
+  component.name: link_distal_phalanx
+  parent occurrence: None
+  world transform cm: [1.0000000000000009, -2.775557561562891e-16, 4.765298465871948e-17, 0.7677000000000019, -6.336931780379618e-17, -5.499109161372041e-17, -1.0000000000000009, -4.750400000000002, 2.775557561562891e-16, 1.0000000000000009, -5.499109161372042e-17, 15.2318, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [1.0000000000000009, -2.775557561562891e-16, 4.765298465871948e-17, 0.767700000000002, -6.336931780379618e-17, -5.499109161372041e-17, -1.0000000000000009, -4.330300000000001, 2.775557561562891e-16, 1.0000000000000009, -5.499109161372042e-17, 14.5918, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 6
+  mass: 0.012418112790475753
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_distal_phalanx_4.stl)
+
+- link: link_distal_phalanx_5
+  fullPathName: link_distal_phalanx:5
+  component.name: link_distal_phalanx
+  parent occurrence: None
+  world transform cm: [0.9848077530122108, 0.17364817766692878, 4.74121610027911e-16, 4.293139553451995, 3.8857805861880474e-16, -1.0755285551056203e-16, -0.9999999999999997, -4.750399999999996, -0.17364817766692936, 0.9848077530122086, -1.446596748638784e-16, 13.805193007498517, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [0.9848077530122108, 0.17364817766692878, 4.74121610027911e-16, 4.18200471974516, 3.8857805861880474e-16, -1.0755285551056203e-16, -0.9999999999999997, -4.330299999999997, -0.17364817766692936, 0.9848077530122086, -1.446596748638784e-16, 13.174916045570702, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 6
+  mass: 0.012418112790475753
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_distal_phalanx_5.stl)
+
+- link: link_finger_tip_1
+  fullPathName: link_finger_tip:1
+  component.name: link_finger_tip
+  parent occurrence: None
+  world transform cm: [-0.9999999999999936, -1.632721744513027e-14, 8.915118643315522e-12, -4.117699999999527, -3.255792435408633e-12, -0.9304175679835105, -0.36650122672053964, -16.33806960595434, 8.29226085715155e-12, -0.3665012267205241, 0.9304175679835072, 0.9822703951888903, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [-0.9999999999999936, -1.632721744513027e-14, 8.915118643315522e-12, -4.117700000000028, -3.255792435408633e-12, -0.9304175679835105, -0.36650122672053964, -14.986952629174738, 8.29226085715155e-12, -0.3665012267205241, 0.9304175679835072, 1.451292095175089, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 3
+  mass: 0.018109034758423927
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_finger_tip_1.stl)
+
+- link: link_finger_tip_2
+  fullPathName: link_finger_tip:2
+  component.name: link_finger_tip
+  parent occurrence: None
+  world transform cm: [1.0000000000000002, -2.3592239273284576e-16, -3.4159948346711804e-17, -4.032300000000005, -3.4159948346711977e-17, -7.539030796013302e-17, -0.9999999999999967, -4.389599999999999, -5.551115123125783e-17, 0.9999999999999964, -7.539030796013307e-17, 18.920799999999986, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [1.0000000000000002, -2.3592239273284576e-16, -3.4159948346711804e-17, -4.032300000000005, -3.4159948346711977e-17, -7.539030796013302e-17, -0.9999999999999967, -4.330799999999999, -5.551115123125783e-17, 0.9999999999999964, -7.539030796013307e-17, 17.49179999999999, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 3
+  mass: 0.018109034758423927
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_finger_tip_2.stl)
+
+- link: link_finger_tip_3
+  fullPathName: link_finger_tip:3
+  component.name: link_finger_tip
+  parent occurrence: None
+  world transform cm: [0.9999999999999998, 1.1102230246251564e-16, -3.438984886967763e-17, -1.6022999999999987, -3.4389848869677686e-17, -9.512587674256196e-18, -0.9999999999999993, -4.389600000000001, -1.2599587819155168e-47, 0.9999999999999993, -9.512587674256194e-18, 18.920799999999986, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [0.9999999999999998, 1.1102230246251564e-16, -3.438984886967763e-17, -1.602299999999999, -3.4389848869677686e-17, -9.512587674256196e-18, -0.9999999999999993, -4.330800000000001, -1.2599587819155168e-47, 0.9999999999999993, -9.512587674256194e-18, 17.491799999999987, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 3
+  mass: 0.018109034758423927
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_finger_tip_3.stl)
+
+- link: link_finger_tip_4
+  fullPathName: link_finger_tip:4
+  component.name: link_finger_tip
+  parent occurrence: None
+  world transform cm: [1.0000000000000002, -5.551115123125784e-17, -1.3275825684286871e-16, 0.7677000000000049, -6.336931780379613e-17, -3.3528113985968076e-18, -1.0000000000000018, -4.389600000000002, 5.551115123125789e-17, 1.000000000000001, 2.1869179352643458e-16, 18.9208, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [1.0000000000000002, -5.551115123125784e-17, -1.3275825684286871e-16, 0.767700000000005, -6.336931780379613e-17, -3.3528113985968076e-18, -1.0000000000000018, -4.330800000000003, 5.551115123125789e-17, 1.000000000000001, 2.1869179352643458e-16, 17.491799999999998, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 3
+  mass: 0.018109034758423927
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_finger_tip_4.stl)
+
+- link: link_finger_tip_5
+  fullPathName: link_finger_tip:5
+  component.name: link_finger_tip
+  parent occurrence: None
+  world transform cm: [0.9848077530122104, 0.17364817766692917, 3.9204750557075835e-16, 4.933727680865295, 3.885780586188048e-16, -9.71445146547012e-17, -0.9999999999999997, -4.389599999999997, -0.1736481776669293, 0.9848077530122092, -1.5959455978986627e-15, 17.438148808360552, 0.0, 0.0, 0.0, 1.0]
+  link frame transform cm: [0.9848077530122104, 0.17364817766692917, 3.9204750557075835e-16, 4.685584434979253, 3.885780586188048e-16, -9.71445146547012e-17, -0.9999999999999997, -4.330799999999997, -0.1736481776669293, 0.9848077530122092, -1.5959455978986627e-15, 16.030858529306105, 0.0, 0.0, 0.0, 1.0] (source: joint_frame)
+  body count: 3
+  mass: 0.018109034758423927
+  mesh exported: True (C:/Users/Win11/Desktop/URDF_TEST/1001_5/left\mmhand_left_hand_assembly_description\meshes\link_finger_tip_5.stl)
+
+joints:
+- joint: thumb_cmc_joint
+  source: joint
+  Fusion name: thumb_cmc_joint
+  occurrenceOne (child side): link_left_thumb_base:1+skeleton_left_thumb_base:1
+  occurrenceTwo (parent side): link_left_palm:1+skeleton_left_palm:1
+  parent link: link_left_palm_1
+  child link: link_left_thumb_base_1
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.942478, 0.0]
+  origin xyz/rpy: [-0.041177, -0.025543, 0.046908] / [1.570796, 1.570796, 0.0]
+  axis (child link frame): [0.0, 0.0, 1.0]
+  raw axis (root frame): [0.0, -1.0, 0.0]
+
+- joint: thumb_aa_joint
+  source: joint
+  Fusion name: thumb_aa_joint
+  occurrenceOne (child side): link_aa_without_fin:1+skeleton_abduction_adduction:1
+  occurrenceTwo (parent side): link_left_thumb_base:1+skeleton_left_thumb_base:1
+  parent link: link_left_thumb_base_1
+  child link: link_aa_without_fin_1
+  type: revolute
+  current joint value: 0.0
+  limits: [-1.308997, 0.436332]
+  origin xyz/rpy: [0.002821, 0.0, 0.049071] / [-1.570796, 1.195551, -3.141593]
+  axis (child link frame): [0.0, -1.0, 0.0]
+  raw axis (root frame): [-0.0, -0.366501, 0.930418]
+
+- joint: little_aa_joint
+  source: joint
+  Fusion name: little_aa_joint
+  occurrenceOne (child side): link_aa_without_fin:2+skeleton_abduction_adduction:1
+  occurrenceTwo (parent side): link_left_palm:1+skeleton_left_palm:1
+  parent link: link_left_palm_1
+  child link: link_aa_without_fin_2
+  type: revolute
+  current joint value: 6.195918844579871
+  limits: [-7.417649, -5.8294]
+  origin xyz/rpy: [0.032815, -0.043243, 0.080679] / [3.141593, 1.396263, -3.141593]
+  axis (child link frame): [0.0, -1.0, -0.0]
+  raw axis (root frame): [0.0, -1.0, 0.0]
+
+- joint: index_aa_joint
+  source: joint
+  Fusion name: index_aa_joint
+  occurrenceOne (child side): link_aa_with_fin:1+skeleton_abduction_adduction:1
+  occurrenceTwo (parent side): link_left_palm:1+skeleton_left_palm:1
+  parent link: link_left_palm_1
+  child link: link_aa_with_fin_1
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.488692, 0.628319]
+  origin xyz/rpy: [-0.040323, -0.043243, 0.09406] / [0.0, 1.570796, 0.0]
+  axis (child link frame): [-0.0, -1.0, 0.0]
+  raw axis (root frame): [0.0, -1.0, 0.0]
+
+- joint: middle_aa_joint
+  source: joint
+  Fusion name: middle_aa_joint
+  occurrenceOne (child side): link_aa_with_fin:2+skeleton_abduction_adduction:1
+  occurrenceTwo (parent side): link_left_palm:1+skeleton_left_palm:1
+  parent link: link_left_palm_1
+  child link: link_aa_with_fin_2
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.558505, 0.523599]
+  origin xyz/rpy: [-0.016023, -0.043243, 0.09406] / [0.0, 1.570796, 0.0]
+  axis (child link frame): [0.0, -1.0, 0.0]
+  raw axis (root frame): [0.0, -1.0, 0.0]
+
+- joint: ring_aa_joint
+  source: joint
+  Fusion name: ring_aa_joint
+  occurrenceOne (child side): link_aa_with_fin:3+skeleton_abduction_adduction:1
+  occurrenceTwo (parent side): link_left_palm:1+skeleton_left_palm:1
+  parent link: link_left_palm_1
+  child link: link_aa_with_fin_3
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.802851, 0.453786]
+  origin xyz/rpy: [0.007677, -0.043243, 0.09406] / [0.0, 1.570796, 0.0]
+  axis (child link frame): [0.0, -1.0, 0.0]
+  raw axis (root frame): [0.0, -1.0, 0.0]
+
+- joint: thumb_mcp_fe_joint
+  source: joint
+  Fusion name: thumb_mcp_fe_joint
+  occurrenceOne (child side): link_proximal_phalanx:1+skeleton_proximal_phalanx_and_sensor:1
+  occurrenceTwo (parent side): link_aa_without_fin:1+skeleton_abduction_adduction:1
+  parent link: link_aa_without_fin_1
+  child link: link_proximal_phalanx_1
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.331613, 1.570796]
+  origin xyz/rpy: [-0.012725, 0.0, -0.0] / [1.570796, -1.570796, 0.0]
+  axis (child link frame): [1.0, 0.0, -0.0]
+  raw axis (root frame): [-1.0, -0.0, 0.0]
+
+- joint: index_mcp_fe_joint
+  source: joint
+  Fusion name: index_mcp_fe_joint
+  occurrenceOne (child side): link_proximal_phalanx:2+skeleton_proximal_phalanx_and_sensor:1
+  occurrenceTwo (parent side): link_aa_with_fin:1+skeleton_abduction_adduction:1
+  parent link: link_aa_with_fin_1
+  child link: link_proximal_phalanx_2
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.244346, 1.570796]
+  origin xyz/rpy: [-0.012725, -0.0, -0.0] / [1.570796, -1.570796, 0.0]
+  axis (child link frame): [1.0, -0.0, -0.0]
+  raw axis (root frame): [1.0, -0.0, 0.0]
+
+- joint: middle_mcp_fe_joint
+  source: joint
+  Fusion name: middle_mcp_fe_joint
+  occurrenceOne (child side): link_proximal_phalanx:3+skeleton_proximal_phalanx_and_sensor:1
+  occurrenceTwo (parent side): link_aa_with_fin:2+skeleton_abduction_adduction:1
+  parent link: link_aa_with_fin_2
+  child link: link_proximal_phalanx_3
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.244346, 1.570796]
+  origin xyz/rpy: [-0.012725, -0.0, 0.0] / [1.570796, -1.570796, 0.0]
+  axis (child link frame): [1.0, 0.0, -0.0]
+  raw axis (root frame): [1.0, -0.0, 0.0]
+
+- joint: ring_mcp_fe_joint
+  source: joint
+  Fusion name: ring_mcp_fe_joint
+  occurrenceOne (child side): link_proximal_phalanx:4+skeleton_proximal_phalanx_and_sensor:1
+  occurrenceTwo (parent side): link_aa_with_fin:3+skeleton_abduction_adduction:1
+  parent link: link_aa_with_fin_3
+  child link: link_proximal_phalanx_4
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.244346, 1.570796]
+  origin xyz/rpy: [-0.012725, 0.0, -0.0] / [1.570796, -1.570796, 0.0]
+  axis (child link frame): [1.0, -0.0, -0.0]
+  raw axis (root frame): [1.0, -0.0, 0.0]
+
+- joint: little_mcp_fe_joint
+  source: joint
+  Fusion name: little_mcp_fe_joint 
+  occurrenceOne (child side): link_proximal_phalanx:5+skeleton_proximal_phalanx_and_sensor:1
+  occurrenceTwo (parent side): link_aa_without_fin:2+skeleton_abduction_adduction:1
+  parent link: link_aa_without_fin_2
+  child link: link_proximal_phalanx_5
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.244346, 1.570796]
+  origin xyz/rpy: [-0.012725, 0.0, -0.0] / [1.570796, -1.570796, 0.0]
+  axis (child link frame): [1.0, 0.0, 0.0]
+  raw axis (root frame): [0.984808, 0.0, -0.173648]
+
+- joint: thumb_pip_joint
+  source: joint
+  Fusion name: thumb_pip_joint
+  occurrenceOne (child side): link_distal_phalanx:1+skeleton_distal_phalanx_and_sensor:1
+  occurrenceTwo (parent side): link_proximal_phalanx:1+skeleton_proximal_phalanx_and_sensor:1
+  parent link: link_proximal_phalanx_1
+  child link: link_distal_phalanx_1
+  type: revolute
+  current joint value: 6.283185307179586
+  limits: [-6.440265, -4.729842]
+  origin xyz/rpy: [0.0, 0.039133, 6e-05] / [-0.0, -0.0, 0.0]
+  axis (child link frame): [1.0, 0.0, -0.0]
+  raw axis (root frame): [-1.0, -0.0, 0.0]
+
+- joint: index_pip_joint
+  source: joint
+  Fusion name: index_pip_joint 
+  occurrenceOne (child side): link_distal_phalanx:2+skeleton_distal_phalanx_and_sensor:1
+  occurrenceTwo (parent side): link_proximal_phalanx:2+skeleton_proximal_phalanx_and_sensor:1
+  parent link: link_proximal_phalanx_2
+  child link: link_distal_phalanx_2
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.15708, 1.762783]
+  origin xyz/rpy: [0.0, 0.039133, 6e-05] / [-0.0, 0.0, -0.0]
+  axis (child link frame): [1.0, -0.0, -0.0]
+  raw axis (root frame): [1.0, -0.0, 0.0]
+
+- joint: middle_pip_joint
+  source: joint
+  Fusion name: middle_pip_joint
+  occurrenceOne (child side): link_distal_phalanx:3+skeleton_distal_phalanx_and_sensor:1
+  occurrenceTwo (parent side): link_proximal_phalanx:3+skeleton_proximal_phalanx_and_sensor:1
+  parent link: link_proximal_phalanx_3
+  child link: link_distal_phalanx_3
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.15708, 1.553343]
+  origin xyz/rpy: [0.0, 0.039133, 6e-05] / [-0.0, -0.0, 0.0]
+  axis (child link frame): [1.0, 0.0, -0.0]
+  raw axis (root frame): [1.0, -0.0, 0.0]
+
+- joint: ring_pip_joint
+  source: joint
+  Fusion name: ring_pip_joint 
+  occurrenceOne (child side): link_distal_phalanx:4+skeleton_distal_phalanx_and_sensor:1
+  occurrenceTwo (parent side): link_proximal_phalanx:4+skeleton_proximal_phalanx_and_sensor:1
+  parent link: link_proximal_phalanx_4
+  child link: link_distal_phalanx_4
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.15708, 1.553343]
+  origin xyz/rpy: [0.0, 0.039133, 6e-05] / [0.0, -0.0, 0.0]
+  axis (child link frame): [1.0, -0.0, 0.0]
+  raw axis (root frame): [1.0, -0.0, 0.0]
+
+- joint: little_pip_joint
+  source: joint
+  Fusion name: little_pip_joint 
+  occurrenceOne (child side): link_distal_phalanx:5+skeleton_distal_phalanx_and_sensor:1
+  occurrenceTwo (parent side): link_proximal_phalanx:5+skeleton_proximal_phalanx_and_sensor:1
+  parent link: link_proximal_phalanx_5
+  child link: link_distal_phalanx_5
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.15708, 1.553343]
+  origin xyz/rpy: [0.0, 0.039133, 6e-05] / [-0.0, -0.0, 0.0]
+  axis (child link frame): [1.0, 0.0, 0.0]
+  raw axis (root frame): [0.984808, 0.0, -0.173648]
+
+- joint: thumb_dip_joint
+  source: joint
+  Fusion name: thumb_dip_joint
+  occurrenceOne (child side): link_finger_tip:1+skeleton_fingertip_and_sensor:1
+  occurrenceTwo (parent side): link_distal_phalanx:1+skeleton_distal_phalanx_and_sensor:1
+  parent link: link_distal_phalanx_1
+  child link: link_finger_tip_1
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.226893, 1.762783]
+  origin xyz/rpy: [0.0, 0.029, 5e-06] / [-0.0, 0.0, 0.0]
+  axis (child link frame): [1.0, 0.0, -0.0]
+  raw axis (root frame): [-1.0, -0.0, 0.0]
+
+- joint: index_dip_joint
+  source: joint
+  Fusion name: index_dip_joint
+  occurrenceOne (child side): link_finger_tip:2+skeleton_fingertip_and_sensor:1
+  occurrenceTwo (parent side): link_distal_phalanx:2+skeleton_distal_phalanx_and_sensor:1
+  parent link: link_distal_phalanx_2
+  child link: link_finger_tip_2
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.226893, 1.762783]
+  origin xyz/rpy: [-0.0, 0.029, 5e-06] / [-0.0, 0.0, -0.0]
+  axis (child link frame): [1.0, -0.0, -0.0]
+  raw axis (root frame): [1.0, -0.0, 0.0]
+
+- joint: middle_dip_joint
+  source: joint
+  Fusion name: middle_dip_joint
+  occurrenceOne (child side): link_finger_tip:3+skeleton_fingertip_and_sensor:1
+  occurrenceTwo (parent side): link_distal_phalanx:3+skeleton_distal_phalanx_and_sensor:1
+  parent link: link_distal_phalanx_3
+  child link: link_finger_tip_3
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.226893, 1.762783]
+  origin xyz/rpy: [-0.0, 0.029, 5e-06] / [-0.0, -0.0, 0.0]
+  axis (child link frame): [1.0, 0.0, -0.0]
+  raw axis (root frame): [1.0, -0.0, -0.0]
+
+- joint: ring_dip_joint
+  source: joint
+  Fusion name: ring_dip_joint 
+  occurrenceOne (child side): link_finger_tip:4+skeleton_fingertip_and_sensor:1
+  occurrenceTwo (parent side): link_distal_phalanx:4+skeleton_distal_phalanx_and_sensor:1
+  parent link: link_distal_phalanx_4
+  child link: link_finger_tip_4
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.226893, 1.762783]
+  origin xyz/rpy: [0.0, 0.029, 5e-06] / [-0.0, -0.0, -0.0]
+  axis (child link frame): [1.0, -0.0, -0.0]
+  raw axis (root frame): [1.0, -0.0, 0.0]
+
+- joint: little_dip_joint
+  source: joint
+  Fusion name: little_dip_joint 
+  occurrenceOne (child side): link_finger_tip:5+skeleton_fingertip_and_sensor:1
+  occurrenceTwo (parent side): link_distal_phalanx:5+skeleton_distal_phalanx_and_sensor:1
+  parent link: link_distal_phalanx_5
+  child link: link_finger_tip_5
+  type: revolute
+  current joint value: 0.0
+  limits: [-0.226893, 1.762783]
+  origin xyz/rpy: [-0.0, 0.029, 5e-06] / [0.0, -0.0, -0.0]
+  axis (child link frame): [1.0, 0.0, 0.0]
+  raw axis (root frame): [0.984808, 0.0, -0.173648]
+
+- joint: link_left_palm_1_fixed
+  source: implicit_fixed_joint
+  Fusion name: link_left_palm_1_fixed
+  occurrenceOne (child side): None
+  occurrenceTwo (parent side): None
+  parent link: base_link
+  child link: link_left_palm_1
+  type: fixed
+  current joint value: None
+  limits: [0.0, 0.0]
+  origin xyz/rpy: [0.0, 0.0, 0.0] / [0.0, -0.0, 0.0]
+  axis (child link frame): [0.0, 0.0, 0.0]
+  raw axis (root frame): [0.0, 0.0, 0.0]
+

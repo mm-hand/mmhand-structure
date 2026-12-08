@@ -1,0 +1,942 @@
+<?xml version="1.0" ?>
+<robot name="mmhand_right_hand_assembly">
+
+<material name="silver">
+  <color rgba="0.700 0.700 0.700 1.000"/>
+</material>
+
+<link name="base_link"/>
+
+<link name="link_right_thumb_base_1">
+  <inertial>
+    <origin xyz="-2.6e-05 -1e-06 0.021926" rpy="0.0 0.0 0.0"/>
+    <mass value="0.01854101588427129"/>
+    <inertia ixx="5.9999999999999764e-06" iyy="5.9999999999999764e-06" izz="1e-06" ixy="9.4039548065783e-38" iyz="6.123233995736737e-22" ixz="-1.6140106525422293e-37"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.046902 0.033374 -0.025543" rpy="-1.570796 0.0 -1.570796"/>
+    <geometry>
+      <mesh filename="../meshes/link_right_thumb_base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="-0.046902 0.033374 -0.025543" rpy="-1.570796 0.0 -1.570796"/>
+    <geometry>
+      <mesh filename="../meshes/link_right_thumb_base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_right_thumb_base_1_skeleton"/>
+
+<link name="link_right_palm_1">
+  <inertial>
+    <origin xyz="-0.008042 -0.057165 0.047831" rpy="0.0 0.0 0.0"/>
+    <mass value="0.7520835372862795"/>
+    <inertia ixx="0.000755" iyy="0.001092" izz="0.000694" ixy="-6e-05" iyz="-3.7e-05" ixz="-9.9e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_right_palm_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_right_palm_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_right_palm_1_skeleton"/>
+
+<link name="link_aa_without_fin_1">
+  <inertial>
+    <origin xyz="-0.006916 -0.000723 -7.7e-05" rpy="0.0 0.0 0.0"/>
+    <mass value="0.003430476453691988"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.053266 0.06836 0.033374" rpy="1.195551 1.570796 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_aa_without_fin_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="0.053266 0.06836 0.033374" rpy="1.195551 1.570796 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_aa_without_fin_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_aa_without_fin_1_skeleton"/>
+
+<link name="link_aa_without_fin_2">
+  <inertial>
+    <origin xyz="-0.006916 -0.000723 -7.7e-05" rpy="0.0 0.0 0.0"/>
+    <mass value="0.003430476453691988"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.084709 0.043389 0.031061" rpy="0.0 -1.48353 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_aa_without_fin_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="0.084709 0.043389 0.031061" rpy="0.0 -1.48353 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_aa_without_fin_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_aa_without_fin_2_skeleton"/>
+
+<link name="link_aa_with_fin_1">
+  <inertial>
+    <origin xyz="-0.006264 -0.000623 3e-06" rpy="0.0 0.0 0.0"/>
+    <mass value="0.0038069183751201882"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.09506 0.043389 0.013188" rpy="0.0 -1.570796 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_aa_with_fin_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="0.09506 0.043389 0.013188" rpy="0.0 -1.570796 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_aa_with_fin_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_aa_with_fin_1_skeleton"/>
+
+<link name="link_aa_with_fin_2">
+  <inertial>
+    <origin xyz="-0.006264 -0.000623 3e-06" rpy="0.0 0.0 0.0"/>
+    <mass value="0.0038069183751201882"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.09506 0.043389 -0.010812" rpy="0.0 -1.570796 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_aa_with_fin_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="0.09506 0.043389 -0.010812" rpy="0.0 -1.570796 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_aa_with_fin_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_aa_with_fin_2_skeleton"/>
+
+<link name="link_aa_with_fin_3">
+  <inertial>
+    <origin xyz="-0.006264 -0.000623 3e-06" rpy="0.0 0.0 0.0"/>
+    <mass value="0.0038069183751201882"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.09506 0.043389 -0.034812" rpy="0.0 -1.570796 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_aa_with_fin_3.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="0.09506 0.043389 -0.034812" rpy="0.0 -1.570796 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_aa_with_fin_3.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_aa_with_fin_3_skeleton"/>
+
+<link name="link_proximal_phalanx_1">
+  <inertial>
+    <origin xyz="0.00103 0.019834 0.002568" rpy="0.0 0.0 0.0"/>
+    <mass value="0.014033916892387779"/>
+    <inertia ixx="2.0000000000000025e-06" iyy="1.134323149190413e-06" izz="1.8656768508095827e-06" ixy="1.0209894797543953e-21" iyz="-3.409991800312495e-07" ixz="-7.009133930084562e-22"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.033374 -0.065991 -0.06836" rpy="-0.375246 0.0 -3.141593"/>
+    <geometry>
+      <mesh filename="../meshes/link_proximal_phalanx_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="0.033374 -0.065991 -0.06836" rpy="-0.375246 0.0 -3.141593"/>
+    <geometry>
+      <mesh filename="../meshes/link_proximal_phalanx_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_proximal_phalanx_1_skeleton_sensor"/>
+
+<link name="link_proximal_phalanx_2">
+  <inertial>
+    <origin xyz="0.00103 0.019834 0.002568" rpy="0.0 0.0 0.0"/>
+    <mass value="0.014033916892387779"/>
+    <inertia ixx="1.992403876506119e-06" iyy="1.0075961234938885e-06" izz="2.0000000000000016e-06" ixy="-8.682408883346526e-08" iyz="6.921635385827537e-20" ixz="7.671380890783567e-21"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.031061 -0.097434 -0.043389" rpy="-1.570796 0.0 -0.087266"/>
+    <geometry>
+      <mesh filename="../meshes/link_proximal_phalanx_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="0.031061 -0.097434 -0.043389" rpy="-1.570796 0.0 -0.087266"/>
+    <geometry>
+      <mesh filename="../meshes/link_proximal_phalanx_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_proximal_phalanx_2_skeleton_sensor"/>
+
+<link name="link_proximal_phalanx_3">
+  <inertial>
+    <origin xyz="0.00103 0.019834 0.002568" rpy="0.0 0.0 0.0"/>
+    <mass value="0.014033916892387779"/>
+    <inertia ixx="2.0000000000000016e-06" iyy="9.999999999999928e-07" izz="1.9999999999999897e-06" ixy="1.2143064331837658e-22" iyz="2.8271958417779922e-22" ixz="1.418485629998233e-21"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.013188 -0.107785 -0.043389" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_proximal_phalanx_3.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="0.013188 -0.107785 -0.043389" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_proximal_phalanx_3.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_proximal_phalanx_3_skeleton_sensor"/>
+
+<link name="link_proximal_phalanx_4">
+  <inertial>
+    <origin xyz="0.00103 0.019834 0.002568" rpy="0.0 0.0 0.0"/>
+    <mass value="0.014033916892387779"/>
+    <inertia ixx="2e-06" iyy="1e-06" izz="2e-06" ixy="-1.2246467991473532e-22" iyz="1.16186130484028e-22" ixz="-1.422869728025816e-38"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.010812 -0.107785 -0.043389" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_proximal_phalanx_4.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="-0.010812 -0.107785 -0.043389" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_proximal_phalanx_4.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_proximal_phalanx_4_skeleton_sensor"/>
+
+<link name="link_proximal_phalanx_5">
+  <inertial>
+    <origin xyz="0.00103 0.019834 0.002568" rpy="0.0 0.0 0.0"/>
+    <mass value="0.014033916892387779"/>
+    <inertia ixx="2e-06" iyy="1e-06" izz="2e-06" ixy="-1.2246467991473532e-22" iyz="1.16186130484028e-22" ixz="-1.422869728025816e-38"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.034812 -0.107785 -0.043389" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_proximal_phalanx_5.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="-0.034812 -0.107785 -0.043389" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_proximal_phalanx_5.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_proximal_phalanx_5_skeleton_sensor"/>
+
+<link name="link_distal_phalanx_1">
+  <inertial>
+    <origin xyz="0.000698 0.014422 0.002809" rpy="0.0 0.0 0.0"/>
+    <mass value="0.012418112790475753"/>
+    <inertia ixx="1.0000000000000004e-06" iyy="1.000000000000001e-06" izz="9.999999999999983e-07" ixy="-1.774997651797764e-22" iyz="-2.6469779601696886e-21" ixz="9.055115273976066e-22"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.033374 -0.105124 -0.06842" rpy="-0.375246 0.0 3.141593"/>
+    <geometry>
+      <mesh filename="../meshes/link_distal_phalanx_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="0.000588 0.014247 0.000732" rpy="1.56629 0.1186 0.006961"/>
+    <geometry>
+      <cylinder radius="0.009393172" length="0.020658462"/>
+    </geometry>
+  </collision>
+  <collision name="collision_1">
+    <origin xyz="0.00051 0.024576 0.000686" rpy="-0.375246 0.0 3.141593"/>
+    <geometry>
+      <sphere radius="0.009393172"/>
+    </geometry>
+  </collision>
+  <collision name="collision_2">
+    <origin xyz="0.000665 0.003918 0.000778" rpy="-0.375246 0.0 3.141593"/>
+    <geometry>
+      <sphere radius="0.009393172"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_distal_phalanx_1_skeleton_sensor"/>
+
+<link name="link_distal_phalanx_2">
+  <inertial>
+    <origin xyz="0.000698 0.014422 0.002809" rpy="0.0 0.0 0.0"/>
+    <mass value="0.012418112790475753"/>
+    <inertia ixx="9.99999999999999e-07" iyy="9.999999999999978e-07" izz="9.999999999999991e-07" ixy="2.144052147737448e-21" iyz="3.081417093089299e-22" ixz="1.5038938378581252e-21"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.031061 -0.136567 -0.043449" rpy="-1.570796 0.0 -0.087266"/>
+    <geometry>
+      <mesh filename="../meshes/link_distal_phalanx_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="0.000592 0.014274 0.000711" rpy="-1.575227 0.120683 0.007713"/>
+    <geometry>
+      <cylinder radius="0.009375569" length="0.020721361"/>
+    </geometry>
+  </collision>
+  <collision name="collision_1">
+    <origin xyz="0.000677 0.003914 0.000756" rpy="-1.570796 0.0 -0.087266"/>
+    <geometry>
+      <sphere radius="0.009375569"/>
+    </geometry>
+  </collision>
+  <collision name="collision_2">
+    <origin xyz="0.000506 0.024634 0.000665" rpy="-1.570796 0.0 -0.087266"/>
+    <geometry>
+      <sphere radius="0.009375569"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_distal_phalanx_2_skeleton_sensor"/>
+
+<link name="link_distal_phalanx_3">
+  <inertial>
+    <origin xyz="0.000698 0.014422 0.002809" rpy="0.0 0.0 0.0"/>
+    <mass value="0.012418112790475753"/>
+    <inertia ixx="9.999999999999966e-07" iyy="9.999999999999898e-07" izz="1.0000000000000055e-06" ixy="2.394785758585978e-21" iyz="-1.4988010832438896e-21" ixz="1.2716742806353991e-21"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.013188 -0.146918 -0.043449" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_distal_phalanx_3.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="0.000575 0.01417 0.000653" rpy="-1.575114 0.11052 0.006456"/>
+    <geometry>
+      <cylinder radius="0.009312669" length="0.021126957"/>
+    </geometry>
+  </collision>
+  <collision name="collision_1">
+    <origin xyz="0.000648 0.003607 0.000698" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <sphere radius="0.009312669"/>
+    </geometry>
+  </collision>
+  <collision name="collision_2">
+    <origin xyz="0.000502 0.024733 0.000608" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <sphere radius="0.009312669"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_distal_phalanx_3_skeleton_sensor"/>
+
+<link name="link_distal_phalanx_4">
+  <inertial>
+    <origin xyz="0.000698 0.014422 0.002809" rpy="0.0 0.0 0.0"/>
+    <mass value="0.012418112790475753"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="1.422869728025816e-38" iyz="-1.702457837965435e-38" ixz="1.8562379472375173e-38"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.010812 -0.146918 -0.043449" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_distal_phalanx_4.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="0.000575 0.01417 0.000653" rpy="-1.575113 0.110521 0.006456"/>
+    <geometry>
+      <cylinder radius="0.00931267" length="0.021126955"/>
+    </geometry>
+  </collision>
+  <collision name="collision_1">
+    <origin xyz="0.000648 0.003607 0.000698" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <sphere radius="0.00931267"/>
+    </geometry>
+  </collision>
+  <collision name="collision_2">
+    <origin xyz="0.000502 0.024733 0.000608" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <sphere radius="0.00931267"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_distal_phalanx_4_skeleton_sensor"/>
+
+<link name="link_distal_phalanx_5">
+  <inertial>
+    <origin xyz="0.000698 0.014422 0.002809" rpy="0.0 0.0 0.0"/>
+    <mass value="0.012418112790475753"/>
+    <inertia ixx="9.999999999999936e-07" iyy="9.999999999999822e-07" izz="9.999999999999974e-07" ixy="1.922666570825907e-21" iyz="-6.661338147750844e-22" ixz="1.359724237750088e-21"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.034812 -0.146918 -0.043449" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_distal_phalanx_5.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="0.000575 0.01417 0.000653" rpy="-1.575114 0.1105 0.00645"/>
+    <geometry>
+      <cylinder radius="0.009312708" length="0.021126847"/>
+    </geometry>
+  </collision>
+  <collision name="collision_1">
+    <origin xyz="0.000648 0.003607 0.000698" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <sphere radius="0.009312708"/>
+    </geometry>
+  </collision>
+  <collision name="collision_2">
+    <origin xyz="0.000502 0.024733 0.000608" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <sphere radius="0.009312708"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_distal_phalanx_5_skeleton_sensor"/>
+
+<link name="link_finger_tip_1">
+  <inertial>
+    <origin xyz="-1.2e-05 0.019914 0.001439" rpy="0.0 0.0 0.0"/>
+    <mass value="0.018109034758423927"/>
+    <inertia ixx="1.0000000000000008e-06" iyy="9.99999999999998e-07" izz="9.999999999999976e-07" ixy="6.728226702509106e-22" iyz="-5.823351512373329e-22" ixz="-1.4835821699877665e-21"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.033374 -0.134124 -0.068425" rpy="-0.375246 0.0 -3.141593"/>
+    <geometry>
+      <mesh filename="../meshes/link_finger_tip_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="-0.000326 0.015341 -0.000958" rpy="-1.785757 1.115398 2.913843"/>
+    <geometry>
+      <cylinder radius="0.009286284" length="0.021464836"/>
+    </geometry>
+  </collision>
+  <collision name="collision_1">
+    <origin xyz="3.8e-05 0.02602 4.9e-05" rpy="-0.375246 0.0 -3.141593"/>
+    <geometry>
+      <sphere radius="0.009286284"/>
+    </geometry>
+  </collision>
+  <collision name="collision_2">
+    <origin xyz="-0.000691 0.004662 -0.001964" rpy="-0.375246 0.0 -3.141593"/>
+    <geometry>
+      <sphere radius="0.009286284"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_finger_tip_1_skeleton_sensor"/>
+
+<link name="link_finger_tip_2">
+  <inertial>
+    <origin xyz="-1.2e-05 0.019914 0.001439" rpy="0.0 0.0 0.0"/>
+    <mass value="0.018109034758423927"/>
+    <inertia ixx="9.924038765061093e-07" iyy="7.596123493895886e-09" izz="1.0000000000000067e-06" ixy="-8.682408883346493e-08" iyz="2.7206130720448757e-22" ixz="2.923774857286791e-23"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.031061 -0.165567 -0.043454" rpy="-1.570796 0.0 -0.087266"/>
+    <geometry>
+      <mesh filename="../meshes/link_finger_tip_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="-0.000399 0.015458 -0.001056" rpy="1.30964 1.188804 2.861912"/>
+    <geometry>
+      <cylinder radius="0.009381837" length="0.02106069"/>
+    </geometry>
+  </collision>
+  <collision name="collision_1">
+    <origin xyz="-0.000782 0.004983 -0.002069" rpy="-1.570796 0.0 -0.087266"/>
+    <geometry>
+      <sphere radius="0.009381837"/>
+    </geometry>
+  </collision>
+  <collision name="collision_2">
+    <origin xyz="-1.5e-05 0.025932 -4.2e-05" rpy="-1.570796 0.0 -0.087266"/>
+    <geometry>
+      <sphere radius="0.009381837"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_finger_tip_2_skeleton_sensor"/>
+
+<link name="link_finger_tip_3">
+  <inertial>
+    <origin xyz="-1.2e-05 0.019914 0.001439" rpy="0.0 0.0 0.0"/>
+    <mass value="0.018109034758423927"/>
+    <inertia ixx="9.999999999999949e-07" iyy="9.475208851875978e-38" izz="9.999999999999987e-07" ixy="-3.0097452308197526e-22" iyz="6.454785026890368e-23" ixz="1.2550612381524509e-21"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.013188 -0.175918 -0.043454" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_finger_tip_3.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="-0.000396 0.015363 -0.001034" rpy="1.31614 1.186889 2.86987"/>
+    <geometry>
+      <cylinder radius="0.009316767" length="0.021372106"/>
+    </geometry>
+  </collision>
+  <collision name="collision_1">
+    <origin xyz="-0.000767 0.004731 -0.002043" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <sphere radius="0.009316767"/>
+    </geometry>
+  </collision>
+  <collision name="collision_2">
+    <origin xyz="-2.5e-05 0.025995 -2.6e-05" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <sphere radius="0.009316767"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_finger_tip_3_skeleton_sensor"/>
+
+<link name="link_finger_tip_4">
+  <inertial>
+    <origin xyz="-1.2e-05 0.019914 0.001439" rpy="0.0 0.0 0.0"/>
+    <mass value="0.018109034758423927"/>
+    <inertia ixx="1e-06" iyy="1.3914480541390411e-37" izz="1e-06" ixy="-3.6739403974420597e-22" iyz="6.454785026890442e-23" ixz="2.350988701644575e-38"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.010812 -0.175918 -0.043454" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_finger_tip_4.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="-0.000396 0.015363 -0.001034" rpy="1.31614 1.186889 2.86987"/>
+    <geometry>
+      <cylinder radius="0.009316767" length="0.021372107"/>
+    </geometry>
+  </collision>
+  <collision name="collision_1">
+    <origin xyz="-0.000767 0.004731 -0.002043" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <sphere radius="0.009316767"/>
+    </geometry>
+  </collision>
+  <collision name="collision_2">
+    <origin xyz="-2.5e-05 0.025995 -2.6e-05" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <sphere radius="0.009316767"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_finger_tip_4_skeleton_sensor"/>
+
+<link name="link_finger_tip_5">
+  <inertial>
+    <origin xyz="-1.2e-05 0.019914 0.001439" rpy="0.0 0.0 0.0"/>
+    <mass value="0.018109034758423927"/>
+    <inertia ixx="9.999999999999856e-07" iyy="1.8535723721963376e-37" izz="9.999999999999923e-07" ixy="4.256651409797311e-22" iyz="6.454785026890353e-23" ixz="-8.467092263987271e-23"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.034812 -0.175918 -0.043454" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <mesh filename="../meshes/link_finger_tip_5.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision name="collision_0">
+    <origin xyz="-0.000396 0.015363 -0.001034" rpy="1.31614 1.186889 2.86987"/>
+    <geometry>
+      <cylinder radius="0.009316766" length="0.021372107"/>
+    </geometry>
+  </collision>
+  <collision name="collision_1">
+    <origin xyz="-0.000767 0.004731 -0.002043" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <sphere radius="0.009316766"/>
+    </geometry>
+  </collision>
+  <collision name="collision_2">
+    <origin xyz="-2.5e-05 0.025995 -2.6e-05" rpy="-1.570796 0.0 0.0"/>
+    <geometry>
+      <sphere radius="0.009316766"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_finger_tip_5_skeleton_sensor"/>
+
+<joint name="thumb_cmc_joint" type="revolute">
+  <origin xyz="0.033374 -0.025543 0.046902" rpy="1.570796 -1.570796 0.0"/>
+  <parent link="link_right_palm_1"/>
+  <child link="link_right_thumb_base_1"/>
+  <axis xyz="0.0 0.0 -1.0"/>
+  <limit upper="0.0" lower="-0.942478" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="thumb_aa_joint" type="revolute">
+  <origin xyz="-0.002821 0.0 0.049071" rpy="-1.570796 1.195551 0.0"/>
+  <parent link="link_right_thumb_base_1"/>
+  <child link="link_aa_without_fin_1"/>
+  <axis xyz="0.0 -1.0 0.0"/>
+  <limit upper="1.308997" lower="-0.436332" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="little_aa_joint" type="revolute">
+  <origin xyz="-0.038326 -0.043389 0.081679" rpy="0.0 1.48353 0.0"/>
+  <parent link="link_right_palm_1"/>
+  <child link="link_aa_without_fin_2"/>
+  <axis xyz="0.0 1.0 0.0"/>
+  <limit upper="0.0" lower="-0.959931" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="ring_aa_joint" type="revolute">
+  <origin xyz="-0.013188 -0.043389 0.09506" rpy="0.0 1.570796 0.0"/>
+  <parent link="link_right_palm_1"/>
+  <child link="link_aa_with_fin_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+  <limit upper="0.453786" lower="-0.628319" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="middle_aa_joint" type="revolute">
+  <origin xyz="0.010812 -0.043389 0.09506" rpy="0.0 1.570796 0.0"/>
+  <parent link="link_right_palm_1"/>
+  <child link="link_aa_with_fin_2"/>
+  <axis xyz="0.0 1.0 0.0"/>
+  <limit upper="0.523599" lower="-0.488692" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="index_aa_joint" type="revolute">
+  <origin xyz="0.034812 -0.043389 0.09506" rpy="0.0 1.570796 0.0"/>
+  <parent link="link_right_palm_1"/>
+  <child link="link_aa_with_fin_3"/>
+  <axis xyz="0.0 1.0 0.0"/>
+  <limit upper="0.767945" lower="-0.453786" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="thumb_mcp_fe_joint" type="revolute">
+  <origin xyz="-0.012725 0.0 0.0" rpy="1.570796 -1.570796 0.0"/>
+  <parent link="link_aa_without_fin_1"/>
+  <child link="link_proximal_phalanx_1"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.570796" lower="-0.331613" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="little_mcp_fe_joint" type="revolute">
+  <origin xyz="-0.012725 0.0 0.0" rpy="1.570796 -1.570796 0.0"/>
+  <parent link="link_aa_without_fin_2"/>
+  <child link="link_proximal_phalanx_2"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.570796" lower="-0.244346" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="ring_mcp_fe_joint" type="revolute">
+  <origin xyz="-0.012725 0.0 0.0" rpy="1.570796 -1.570796 0.0"/>
+  <parent link="link_aa_with_fin_1"/>
+  <child link="link_proximal_phalanx_3"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.570796" lower="-0.244346" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="middle_mcp_fe_joint" type="revolute">
+  <origin xyz="-0.012725 0.0 0.0" rpy="1.570796 -1.570796 0.0"/>
+  <parent link="link_aa_with_fin_2"/>
+  <child link="link_proximal_phalanx_4"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.570796" lower="-0.244346" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="index_mcp_fe_joint" type="revolute">
+  <origin xyz="-0.012725 0.0 0.0" rpy="1.570796 -1.570796 0.0"/>
+  <parent link="link_aa_with_fin_3"/>
+  <child link="link_proximal_phalanx_5"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.570796" lower="-0.244346" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="thumb_pip_joint" type="revolute">
+  <origin xyz="0.0 0.039133 6e-05" rpy="0.0 0.0 0.0"/>
+  <parent link="link_proximal_phalanx_1"/>
+  <child link="link_distal_phalanx_1"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.553343" lower="-0.15708" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="little_pip_joint" type="revolute">
+  <origin xyz="0.0 0.039133 6e-05" rpy="0.0 0.0 0.0"/>
+  <parent link="link_proximal_phalanx_2"/>
+  <child link="link_distal_phalanx_2"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.553343" lower="-0.15708" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="ring_pip_joint" type="revolute">
+  <origin xyz="0.0 0.039133 6e-05" rpy="0.0 0.0 0.0"/>
+  <parent link="link_proximal_phalanx_3"/>
+  <child link="link_distal_phalanx_3"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.553343" lower="-0.15708" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="middle_pip_joint" type="revolute">
+  <origin xyz="0.0 0.039133 6e-05" rpy="0.0 0.0 0.0"/>
+  <parent link="link_proximal_phalanx_4"/>
+  <child link="link_distal_phalanx_4"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.553343" lower="-0.15708" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="index_pip_joint" type="revolute">
+  <origin xyz="0.0 0.039133 6e-05" rpy="0.0 0.0 0.0"/>
+  <parent link="link_proximal_phalanx_5"/>
+  <child link="link_distal_phalanx_5"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.553343" lower="-0.15708" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="thumb_dip_joint" type="revolute">
+  <origin xyz="0.0 0.029 5e-06" rpy="0.0 0.0 0.0"/>
+  <parent link="link_distal_phalanx_1"/>
+  <child link="link_finger_tip_1"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.762783" lower="-0.226893" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="little_dip_joint" type="revolute">
+  <origin xyz="0.0 0.029 5e-06" rpy="0.0 0.0 0.0"/>
+  <parent link="link_distal_phalanx_2"/>
+  <child link="link_finger_tip_2"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.762783" lower="-0.226893" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="ring_dip_joint" type="revolute">
+  <origin xyz="0.0 0.029 5e-06" rpy="0.0 0.0 0.0"/>
+  <parent link="link_distal_phalanx_3"/>
+  <child link="link_finger_tip_3"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.762783" lower="-0.226893" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="middle_dip_joint" type="revolute">
+  <origin xyz="0.0 0.029 5e-06" rpy="0.0 0.0 0.0"/>
+  <parent link="link_distal_phalanx_4"/>
+  <child link="link_finger_tip_4"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.762783" lower="-0.226893" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="index_dip_joint" type="revolute">
+  <origin xyz="0.0 0.029 5e-06" rpy="0.0 0.0 0.0"/>
+  <parent link="link_distal_phalanx_5"/>
+  <child link="link_finger_tip_5"/>
+  <axis xyz="1.0 0.0 0.0"/>
+  <limit upper="1.762783" lower="-0.226893" effort="100.0" velocity="100.0"/>
+</joint>
+
+<joint name="link_right_palm_1_fixed" type="fixed">
+  <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+  <parent link="base_link"/>
+  <child link="link_right_palm_1"/>
+</joint>
+
+<joint name="link_right_thumb_base_1_skeleton_fixed" type="fixed">
+  <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+  <parent link="link_right_thumb_base_1"/>
+  <child link="link_right_thumb_base_1_skeleton"/>
+</joint>
+
+<joint name="link_right_palm_1_skeleton_fixed" type="fixed">
+  <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+  <parent link="link_right_palm_1"/>
+  <child link="link_right_palm_1_skeleton"/>
+</joint>
+
+<joint name="link_aa_without_fin_1_skeleton_fixed" type="fixed">
+  <origin xyz="-0.012725 -0.001016 0.0" rpy="0.0 0.0 0.0"/>
+  <parent link="link_aa_without_fin_1"/>
+  <child link="link_aa_without_fin_1_skeleton"/>
+</joint>
+
+<joint name="link_aa_without_fin_2_skeleton_fixed" type="fixed">
+  <origin xyz="-0.012725 -0.001016 0.0" rpy="0.0 0.0 0.0"/>
+  <parent link="link_aa_without_fin_2"/>
+  <child link="link_aa_without_fin_2_skeleton"/>
+</joint>
+
+<joint name="link_aa_with_fin_1_skeleton_fixed" type="fixed">
+  <origin xyz="-0.012725 -0.001016 0.0" rpy="0.0 0.0 0.0"/>
+  <parent link="link_aa_with_fin_1"/>
+  <child link="link_aa_with_fin_1_skeleton"/>
+</joint>
+
+<joint name="link_aa_with_fin_2_skeleton_fixed" type="fixed">
+  <origin xyz="-0.012725 -0.001016 0.0" rpy="0.0 0.0 0.0"/>
+  <parent link="link_aa_with_fin_2"/>
+  <child link="link_aa_with_fin_2_skeleton"/>
+</joint>
+
+<joint name="link_aa_with_fin_3_skeleton_fixed" type="fixed">
+  <origin xyz="-0.012725 -0.001016 0.0" rpy="0.0 0.0 0.0"/>
+  <parent link="link_aa_with_fin_3"/>
+  <child link="link_aa_with_fin_3_skeleton"/>
+</joint>
+
+<joint name="link_proximal_phalanx_1_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.014133 0.004695" rpy="0.0 0.0 0.0"/>
+  <parent link="link_proximal_phalanx_1"/>
+  <child link="link_proximal_phalanx_1_skeleton_sensor"/>
+</joint>
+
+<joint name="link_proximal_phalanx_2_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.014133 0.004695" rpy="0.0 0.0 0.0"/>
+  <parent link="link_proximal_phalanx_2"/>
+  <child link="link_proximal_phalanx_2_skeleton_sensor"/>
+</joint>
+
+<joint name="link_proximal_phalanx_3_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.014133 0.004695" rpy="0.0 0.0 0.0"/>
+  <parent link="link_proximal_phalanx_3"/>
+  <child link="link_proximal_phalanx_3_skeleton_sensor"/>
+</joint>
+
+<joint name="link_proximal_phalanx_4_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.014133 0.004695" rpy="0.0 0.0 0.0"/>
+  <parent link="link_proximal_phalanx_4"/>
+  <child link="link_proximal_phalanx_4_skeleton_sensor"/>
+</joint>
+
+<joint name="link_proximal_phalanx_5_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.014133 0.004695" rpy="0.0 0.0 0.0"/>
+  <parent link="link_proximal_phalanx_5"/>
+  <child link="link_proximal_phalanx_5_skeleton_sensor"/>
+</joint>
+
+<joint name="link_distal_phalanx_1_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.0064 0.004201" rpy="0.0 0.0 0.0"/>
+  <parent link="link_distal_phalanx_1"/>
+  <child link="link_distal_phalanx_1_skeleton_sensor"/>
+</joint>
+
+<joint name="link_distal_phalanx_2_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.0064 0.004201" rpy="0.0 0.0 0.0"/>
+  <parent link="link_distal_phalanx_2"/>
+  <child link="link_distal_phalanx_2_skeleton_sensor"/>
+</joint>
+
+<joint name="link_distal_phalanx_3_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.0064 0.004201" rpy="0.0 0.0 0.0"/>
+  <parent link="link_distal_phalanx_3"/>
+  <child link="link_distal_phalanx_3_skeleton_sensor"/>
+</joint>
+
+<joint name="link_distal_phalanx_4_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.0064 0.004201" rpy="0.0 0.0 0.0"/>
+  <parent link="link_distal_phalanx_4"/>
+  <child link="link_distal_phalanx_4_skeleton_sensor"/>
+</joint>
+
+<joint name="link_distal_phalanx_5_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.0064 0.004201" rpy="0.0 0.0 0.0"/>
+  <parent link="link_distal_phalanx_5"/>
+  <child link="link_distal_phalanx_5_skeleton_sensor"/>
+</joint>
+
+<joint name="link_finger_tip_1_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.01429 0.000588" rpy="0.0 0.0 0.0"/>
+  <parent link="link_finger_tip_1"/>
+  <child link="link_finger_tip_1_skeleton_sensor"/>
+</joint>
+
+<joint name="link_finger_tip_2_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.01429 0.000588" rpy="0.0 0.0 0.0"/>
+  <parent link="link_finger_tip_2"/>
+  <child link="link_finger_tip_2_skeleton_sensor"/>
+</joint>
+
+<joint name="link_finger_tip_3_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.01429 0.000588" rpy="0.0 0.0 0.0"/>
+  <parent link="link_finger_tip_3"/>
+  <child link="link_finger_tip_3_skeleton_sensor"/>
+</joint>
+
+<joint name="link_finger_tip_4_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.01429 0.000588" rpy="0.0 0.0 0.0"/>
+  <parent link="link_finger_tip_4"/>
+  <child link="link_finger_tip_4_skeleton_sensor"/>
+</joint>
+
+<joint name="link_finger_tip_5_skeleton_sensor_fixed" type="fixed">
+  <origin xyz="0.0 0.01429 0.000588" rpy="0.0 0.0 0.0"/>
+  <parent link="link_finger_tip_5"/>
+  <child link="link_finger_tip_5_skeleton_sensor"/>
+</joint>
+
+</robot>

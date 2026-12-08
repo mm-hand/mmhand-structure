@@ -1,0 +1,43 @@
+﻿link,primitive_type,reason,size_m,origin_xyz_m,origin_rpy
+link_right_thumb_base_1,mesh,visual mesh fallback,mesh,-0.046902 0.033374 -0.025543,-1.570796 0.0 -1.570796
+link_right_palm_1,mesh,visual mesh fallback,mesh,0.0 0.0 0.0,0.0 0.0 0.0
+link_aa_without_fin_1,mesh,visual mesh fallback,mesh,0.053266 0.06836 0.033374,1.195551 1.570796 0.0
+link_aa_without_fin_2,mesh,visual mesh fallback,mesh,0.084709 0.043389 0.031061,0.0 -1.48353 0.0
+link_aa_with_fin_1,mesh,visual mesh fallback,mesh,0.09506 0.043389 0.013188,0.0 -1.570796 0.0
+link_aa_with_fin_2,mesh,visual mesh fallback,mesh,0.09506 0.043389 -0.010812,0.0 -1.570796 0.0
+link_aa_with_fin_3,mesh,visual mesh fallback,mesh,0.09506 0.043389 -0.034812,0.0 -1.570796 0.0
+link_proximal_phalanx_1,mesh,visual mesh fallback,mesh,0.033374 -0.065991 -0.06836,-0.375246 0.0 -3.141593
+link_proximal_phalanx_2,mesh,visual mesh fallback,mesh,0.031061 -0.097434 -0.043389,-1.570796 0.0 -0.087266
+link_proximal_phalanx_3,mesh,visual mesh fallback,mesh,0.013188 -0.107785 -0.043389,-1.570796 0.0 0.0
+link_proximal_phalanx_4,mesh,visual mesh fallback,mesh,-0.010812 -0.107785 -0.043389,-1.570796 0.0 0.0
+link_proximal_phalanx_5,mesh,visual mesh fallback,mesh,-0.034812 -0.107785 -0.043389,-1.570796 0.0 0.0
+link_distal_phalanx_1,cylinder,elongated round section,radius=0.009393172 length=0.020658462,0.000588 0.014247 0.000732,1.56629 0.1186 0.006961
+link_distal_phalanx_1,sphere,capsule end,radius=0.009393172,0.00051 0.024576 0.000686,-0.375246 0.0 3.141593
+link_distal_phalanx_1,sphere,capsule end,radius=0.009393172,0.000665 0.003918 0.000778,-0.375246 0.0 3.141593
+link_distal_phalanx_2,cylinder,elongated round section,radius=0.009375569 length=0.020721361,0.000592 0.014274 0.000711,-1.575227 0.120683 0.007713
+link_distal_phalanx_2,sphere,capsule end,radius=0.009375569,0.000677 0.003914 0.000756,-1.570796 0.0 -0.087266
+link_distal_phalanx_2,sphere,capsule end,radius=0.009375569,0.000506 0.024634 0.000665,-1.570796 0.0 -0.087266
+link_distal_phalanx_3,cylinder,elongated round section,radius=0.009312669 length=0.021126957,0.000575 0.01417 0.000653,-1.575114 0.11052 0.006456
+link_distal_phalanx_3,sphere,capsule end,radius=0.009312669,0.000648 0.003607 0.000698,-1.570796 0.0 0.0
+link_distal_phalanx_3,sphere,capsule end,radius=0.009312669,0.000502 0.024733 0.000608,-1.570796 0.0 0.0
+link_distal_phalanx_4,cylinder,elongated round section,radius=0.00931267 length=0.021126955,0.000575 0.01417 0.000653,-1.575113 0.110521 0.006456
+link_distal_phalanx_4,sphere,capsule end,radius=0.00931267,0.000648 0.003607 0.000698,-1.570796 0.0 0.0
+link_distal_phalanx_4,sphere,capsule end,radius=0.00931267,0.000502 0.024733 0.000608,-1.570796 0.0 0.0
+link_distal_phalanx_5,cylinder,elongated round section,radius=0.009312708 length=0.021126847,0.000575 0.01417 0.000653,-1.575114 0.1105 0.00645
+link_distal_phalanx_5,sphere,capsule end,radius=0.009312708,0.000648 0.003607 0.000698,-1.570796 0.0 0.0
+link_distal_phalanx_5,sphere,capsule end,radius=0.009312708,0.000502 0.024733 0.000608,-1.570796 0.0 0.0
+link_finger_tip_1,cylinder,elongated round section,radius=0.009286284 length=0.021464836,-0.000326 0.015341 -0.000958,-1.785757 1.115398 2.913843
+link_finger_tip_1,sphere,capsule end,radius=0.009286284,3.8e-05 0.02602 4.9e-05,-0.375246 0.0 -3.141593
+link_finger_tip_1,sphere,capsule end,radius=0.009286284,-0.000691 0.004662 -0.001964,-0.375246 0.0 -3.141593
+link_finger_tip_2,cylinder,elongated round section,radius=0.009381837 length=0.02106069,-0.000399 0.015458 -0.001056,1.30964 1.188804 2.861912
+link_finger_tip_2,sphere,capsule end,radius=0.009381837,-0.000782 0.004983 -0.002069,-1.570796 0.0 -0.087266
+link_finger_tip_2,sphere,capsule end,radius=0.009381837,-1.5e-05 0.025932 -4.2e-05,-1.570796 0.0 -0.087266
+link_finger_tip_3,cylinder,elongated round section,radius=0.009316767 length=0.021372106,-0.000396 0.015363 -0.001034,1.31614 1.186889 2.86987
+link_finger_tip_3,sphere,capsule end,radius=0.009316767,-0.000767 0.004731 -0.002043,-1.570796 0.0 0.0
+link_finger_tip_3,sphere,capsule end,radius=0.009316767,-2.5e-05 0.025995 -2.6e-05,-1.570796 0.0 0.0
+link_finger_tip_4,cylinder,elongated round section,radius=0.009316767 length=0.021372107,-0.000396 0.015363 -0.001034,1.31614 1.186889 2.86987
+link_finger_tip_4,sphere,capsule end,radius=0.009316767,-0.000767 0.004731 -0.002043,-1.570796 0.0 0.0
+link_finger_tip_4,sphere,capsule end,radius=0.009316767,-2.5e-05 0.025995 -2.6e-05,-1.570796 0.0 0.0
+link_finger_tip_5,cylinder,elongated round section,radius=0.009316766 length=0.021372107,-0.000396 0.015363 -0.001034,1.31614 1.186889 2.86987
+link_finger_tip_5,sphere,capsule end,radius=0.009316766,-0.000767 0.004731 -0.002043,-1.570796 0.0 0.0
+link_finger_tip_5,sphere,capsule end,radius=0.009316766,-2.5e-05 0.025995 -2.6e-05,-1.570796 0.0 0.0
